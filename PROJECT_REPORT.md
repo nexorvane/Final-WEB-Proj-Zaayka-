@@ -3,7 +3,8 @@
 **Project Title:** Zaayka Desi Kitchen — Restaurant Ordering, Reservation, Catering & Management Web Application  
 **Framework:** Laravel 13 (`laravel/framework` v13.48.0) on PHP 8.5.12  
 **Database:** MySQL / MariaDB via XAMPP (`zaayka_db` on `127.0.0.1:3306`)  
-**Architecture:** Model–View–Controller (MVC) with Role-Based Access Control (RBAC)
+**Architecture:** Model–View–Controller (MVC) with Role-Based Access Control (RBAC)  
+**GitHub Repository:** https://github.com/nexorvane/Final-WEB-Proj-Zaayka-
 
 ---
 
@@ -40,7 +41,7 @@ All passwords in `zaayka_db` are securely hashed using **bcrypt** (`PASSWORD_DEF
 | **Manager (Staff)** | Kitchen Manager | `manager` | `password123` | `http://127.0.0.1:8000/admin/login` |
 | **Regular Customer** | Test Customer | `customer@zaayka.pk` | `password123` | `http://127.0.0.1:8000/login` |
 
-*(Note: Additional registered accounts in `zaayka_db` such as customer accounts or the `manage` staff account store one-way bcrypt hashes and cannot have plaintext passwords extracted from the database.)*
+*(Note: Additional registered accounts in `zaayka_db` use one-way bcrypt hashes and cannot have plaintext passwords extracted from the database: Staff `manage` / `Mohsin` (`manager`), and Customers `70172860@student.uol.edu.pk`, `Tayyab@gmail.com`, and `Ali.riaz@gmail.com`.)*
 
 ### 3.2 Role-Based Access Control (RBAC) Matrix
 
@@ -149,11 +150,11 @@ The application uses **XAMPP MySQL/MariaDB** (`zaayka_db`) with 14 application t
 | `categories` | 9 | Menu categories (`BBQ`, `Chicken`, `Mutton`, `Handi`, `Karahi`, `Rice & Biryani`, `Appetizers`, `Drinks`, `Desserts`) |
 | `menu_items` | 21 | Dishes with `category_id` FK, price, image, `spice_level`, `is_available`, `is_signature` |
 | `orders` | 8 | Customer orders (`order_number`, `user_id` FK, delivery/GPS, payment, totals, `status`) |
-| `order_items` | — | Line items linked to `orders` (`CASCADE`) and `menu_items` (`SET NULL`) |
+| `order_items` | 10 | Line items linked to `orders` (`CASCADE`) and `menu_items` (`SET NULL`) |
 | `users` | 4 | Registered customer accounts |
 | `admins` | 3 | Staff accounts (`super_admin` and `manager`) |
-| `reservations` | — | Table booking requests |
-| `catering_inquiries` | — | Event catering enquiries |
+| `reservations` | 3 | Table booking requests |
+| `catering_inquiries` | 0 | Event catering enquiries |
 | `branches` | 3 | Active restaurant branches |
 | `contact_messages` | — | Customer contact messages with `is_read` flag |
 | `reviews` | 3 | Customer reviews with `is_approved` moderation flag |

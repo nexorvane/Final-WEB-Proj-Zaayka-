@@ -5,7 +5,9 @@
 **Zaayka Desi Kitchen** is a restaurant ordering, table reservation, catering, and content management web application built on **Laravel 13** (`PHP 8.5`).
 
 - **Customer Features:** Browse menu by category & spice level, AJAX cart, checkout (COD / JazzCash / EasyPaisa + GPS coordinates), live order tracking, customer accounts & order history, table reservations, catering enquiries, contact form, customer reviews, gallery, blog, and branch locations.
-- **Admin Panel (`/admin`):** Revenue & order KPIs, 7-day sales chart, order status management, menu & category CRUD, gallery/blog/branch/review/message management, reservation & catering workflows, customer analytics, and site settings.
+- **Admin Panel (`/admin`) — Role-Separated RBAC:**
+  - **Super Admin (`super_admin`):** Executive revenue & order KPIs, 7-day sales chart, best-selling dishes, order status management & deletion, menu/category CRUD, gallery/blog/review/message management, reservations & catering workflows, customer analytics (`/admin/customers`), branch management (`/admin/branches`), website business settings, and staff accounts (`/admin/settings`).
+  - **Manager (`manager`):** Kitchen & floor operations dashboard (pending, preparing, out-for-delivery, today's guests, live order queue), order processing, menu availability/specials, content/bookings/reviews/messages management, and own password change (no access to revenue figures, customers, branches, website settings, staff accounts, or order deletion).
 
 > **Current vs. Target Database:** The live application currently runs on XAMPP MySQL/MariaDB (`zaayka_db`). This document defines the **MongoDB** database architecture, document schemas, indexes, and SQL-to-MongoDB mapping for Zaayka.
 
