@@ -156,7 +156,7 @@ The application uses **XAMPP MySQL/MariaDB** (`zaayka_db`) with 14 application t
 | `reservations` | 3 | Table booking requests |
 | `catering_inquiries` | 0 | Event catering enquiries |
 | `branches` | 3 | Active restaurant branches |
-| `contact_messages` | — | Customer contact messages with `is_read` flag |
+| `contact_messages` | 1 | Customer contact messages with `is_read` flag |
 | `reviews` | 3 | Customer reviews with `is_approved` moderation flag |
 | `gallery` | 10 | Categorized gallery photos |
 | `blogs` | 3 | Kitchen stories with unique `slug` and `published_at` |
